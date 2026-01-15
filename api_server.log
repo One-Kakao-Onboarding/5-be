@@ -1,0 +1,30 @@
+/Users/tag.me/Downloads/rag/api.py:106: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [11463]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+============================================================
+판교어 변환 API 서버 시작
+============================================================
+URL: http://localhost:8000
+문서: http://localhost:8000/docs
+============================================================
+번역기 초기화 중...
+602개의 용어를 로드했습니다.
+기존 벡터 파일을 로드합니다...
+602개의 벡터를 로드했습니다.
+번역기 초기화 완료!
+대화 튜터 초기화 중...
+602개의 용어를 로드했습니다.
+기존 벡터 파일을 로드합니다...
+602개의 벡터를 로드했습니다.
+대화 튜터 초기화 완료!
+INFO:     192.168.8.204:55342 - "GET /health HTTP/1.1" 200 OK
+INFO:     192.168.8.207:53102 - "OPTIONS /generate-choice-conversation HTTP/1.1" 200 OK
+INFO:     192.168.8.207:53102 - "POST /generate-choice-conversation HTTP/1.1" 200 OK

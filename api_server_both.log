@@ -1,0 +1,24 @@
+/Users/tag.me/Downloads/rag/api.py:44: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [5112]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 48] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+============================================================
+판교어 변환 API 서버 시작
+============================================================
+URL: http://localhost:8000
+문서: http://localhost:8000/docs
+============================================================
+번역기 초기화 중...
+602개의 용어를 로드했습니다.
+기존 벡터 파일을 로드합니다...
+602개의 벡터를 로드했습니다.
+번역기 초기화 완료!
